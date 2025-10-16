@@ -20,5 +20,11 @@ public class Task1 {
             System.out.print(i + " ");
             i += 2;
         }
+        //Task 1: Example 4
+        System.out.println("\nExample 4:");
+        for (int i = 10; i >= 0; i--) {
+            System.out.print(i + " ");
+            i -= 1;
+        }
     }
 }
